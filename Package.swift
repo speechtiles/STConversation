@@ -19,7 +19,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "STConversation",
-            url: "https://www.speechtiles.com/packages/gh/frameworks/STConversation.xcframework-V2.0.1.zip",
-            checksum: "5804a503bb5c8a6bea384f51e6fd261c4a73fac107f722888c5857c4b0d1eada"),
+            url: "https://www.speechtiles.com/packages/gh/frameworks/STConversation.xcframework-V2.1.0.zip",
+            checksum: "b045fc8a23753f0ea5fcc0dd1a7770ed8144ebf3684f44712191df395d8da9b4"),
     ]
 )
